@@ -35,3 +35,5 @@
 .gal-x{top:4px;right:10px}
 .gal-p{left:2px;top:50%;transform:translateY(-50%)}
 .gal-n{right:2px;top:50%;transform:translateY(-50%)}
+/* Séparation « Légendes du club » sur les pages de club */
+.legendes-title{text-align:center;color:var(--gold);font-weight:500;border-top:1px solid var(--gold);max-width:720px;margin:0 auto 1.6rem;padding-top:1.6rem}

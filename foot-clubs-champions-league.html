@@ -32,10 +32,10 @@
 .club-cards .card{width:clamp(140px,40vw,220px)}
 .gal{position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.9);display:flex;align-items:center;justify-content:center;touch-action:pan-y}
 .gal[hidden]{display:none}
-/* Formation foot 1-3-4-3 : la taille d'une carte s'adapte à l'écran pour que 4 cartes tiennent sur une rangée */
-.formation{--w:clamp(68px,19vw,190px)}
+/* Formation foot 1-3-4-3 : la taille d'une carte s'adapte à l'écran (3 par rangée sur téléphone, 4 sur ordinateur) */
+.formation{--w:clamp(92px,29vw,190px)}
 .formation .slot,.formation .f-row.b-trio .slot{width:var(--w)}
-.f-row.b-quad{gap:clamp(6px,2.2vw,28px)}
+.f-row.b-quad{flex-wrap:wrap;gap:clamp(6px,2.2vw,28px)}
 .f-row.b-trio{gap:clamp(10px,5vw,60px)}
 .gal-box{text-align:center;color:#fff;max-width:92vw}
 .gal-box img{max-height:72vh;max-width:86vw;width:auto;height:auto;border-radius:10px;transition:opacity .18s,transform .18s}
@@ -54,6 +54,7 @@
 .f-row.b-solo,.f-row.b-duo{gap:clamp(14px,6vw,70px)}
 .f-row.b-trio{gap:clamp(8px,3vw,40px)}
 .f-row.b-trio .slot{width:clamp(88px,27vw,210px)}
+@media(max-width:600px){.formation{padding:0}.formation .frame{padding:8px}}
 </style>
 </head>
 <body>
@@ -156,8 +157,85 @@
     <div class="f-row b-quad">
       <div class="slot">
         <div class="card"><div class="frame">
-          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1788696751/Cristiano_Ronaldo.png" alt="Cristiano Ronaldo">
-          <h3>Cristiano Ronaldo</h3>
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561959/Ronaldo_-_2007.png" alt="Cristiano Ronaldo (Manchester United)">
+          <h3>Cristiano Ronaldo (Manchester United)</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1788696751/Cristiano_Ronaldo.png" alt="Cristiano Ronaldo (Real Madrid)">
+          <h3>Cristiano Ronaldo (Real Madrid)</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561960/Ronaldo_-_2018.png" alt="Cristiano Ronaldo (Juventus)">
+          <h3>Cristiano Ronaldo (Juventus)</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561959/Bar%C3%A7a_-_Ronaldo.png" alt="Ronaldo R9 (Barça)">
+          <h3>Ronaldo R9 (Barça)</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561977/Inter_-_Ronaldo_01.png" alt="Ronaldo R9 (Inter) 01">
+          <h3>Ronaldo R9 (Inter) 01</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561967/Inter_-_Ronaldo_02.png" alt="Ronaldo R9 (Inter) 02">
+          <h3>Ronaldo R9 (Inter) 02</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1794640167/Bar%C3%A7a_-_Messi_01.png" alt="Messi 01">
+          <h3>Messi 01</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1794640213/Bar%C3%A7a_-_Messi_02.png" alt="Messi 02">
+          <h3>Messi 02</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561979/Neymar_-_2016.png" alt="Neymar Jr (Barça)">
+          <h3>Neymar Jr (Barça)</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561970/Bar%C3%A7a_-_Suarez_-_2017.png" alt="Suárez 2017 (Barça)">
+          <h3>Suárez 2017 (Barça)</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561971/Bar%C3%A7a_-_Suarez_-_2018.png" alt="Suárez 2018 (Barça)">
+          <h3>Suárez 2018 (Barça)</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561969/Bar%C3%A7a_-_Suarez_-_2019.png" alt="Suárez 2019 (Barça)">
+          <h3>Suárez 2019 (Barça)</h3>
           <p class="price">20 €</p>
         </div></div>
       </div>
@@ -184,26 +262,47 @@
       </div>
       <div class="slot">
         <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561968/Inter_-_Adriano_01.png" alt="Adriano (Inter)">
+          <h3>Adriano (Inter)</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
           <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1788696755/Henry_02.png" alt="Henry">
           <h3>Henry</h3>
           <p class="price">20 €</p>
         </div></div>
       </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561969/OM_-_Drogba_01.png" alt="Drogba (OM) 01">
+          <h3>Drogba (OM) 01</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561960/OM_-_Drogba_02_-_01.png" alt="Drogba (OM) 02">
+          <h3>Drogba (OM) 02</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561960/OM_-_Drogba_02_-_02.png" alt="Drogba (OM) 03">
+          <h3>Drogba (OM) 03</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
+      <div class="slot">
+        <div class="card"><div class="frame">
+          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1798561959/OM_-_Drogba_03.png" alt="Drogba (OM) 04">
+          <h3>Drogba (OM) 04</h3>
+          <p class="price">20 €</p>
+        </div></div>
+      </div>
     </div>
-      <div class="slot">
-        <div class="card"><div class="frame">
-          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1794640167/Bar%C3%A7a_-_Messi_01.png" alt="Messi 01">
-          <h3>Messi 01</h3>
-          <p class="price">20 €</p>
-        </div></div>
-      </div>
-      <div class="slot">
-        <div class="card"><div class="frame">
-          <img src="https://res.cloudinary.com/qwlhmio0/image/upload/v1794640213/Bar%C3%A7a_-_Messi_02.png" alt="Messi 02">
-          <h3>Messi 02</h3>
-          <p class="price">20 €</p>
-        </div></div>
-      </div>
   </div>
 </section>
 
